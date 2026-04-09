@@ -1,161 +1,208 @@
-<!-- ===================== BANNER ===================== -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/akshayconqurers/akshayconqurers/main/assets/coding-banner.gif" 
-       alt="Coding Banner" width="100%" style="max-width: 900px; border-radius: 12px;" />
-</p>
+<!-- HEADER -->
+<div align="center">
 
-<h1 align="center">👋 Hey, I'm Akshay Pratap Singh</h1>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Pratap%20Singh&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Engineer%20%7C%20Fullstack%20Developer%20%7C%20IoT%20Builder&descAlignY=58&descSize=16&descColor=90cdf4&animation=fadeIn" width="100%" />
 
-<p align="center">
-  <strong>Cloud Engineer</strong> | <strong>Full-Stack (MERN)</strong> | <strong>IoT & Smart Systems</strong> | <strong>DSA (C++)</strong><br>
-  🎓 B.Tech Computer Science Engineering (2021–2025)
-</p>
+</div>
 
-<p align="center">
-  <em>
-    I build scalable web platforms, cloud-native systems, and real-world IoT solutions.
-    Focused on clean architecture, performance, and practical impact.
-  </em>
-</p>
+<!-- TYPING ANIMATION -->
+<div align="center">
 
-<hr/>
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=GET+%40+HCLTech+%7C+Cloud+%26+Engineering;MERN+Stack+%7C+AWS+%7C+GCP+%7C+Azure;Building+things+that+scale.;Learning+things+that+last.)](https://git.io/typing-svg)
 
-## 💻 Featured Projects
+</div>
 
-### 🏃 Code Marathon — Hackathon Team Formation Platform  
-🔗 https://code-marathon.vercel.app  
+<br/>
 
-- National-level MERN platform for hackathon hosting & team formation  
-- Enabled **50+ user registrations** in pilot testing  
-- Implemented **JWT + GitHub OAuth**, role-based access & responsive UI  
-- Deployed on **Vercel + MongoDB Atlas**  
+<!-- BADGES ROW -->
+<div align="center">
 
-**Tech Stack:** React.js, Node.js, Express.js, MongoDB, TailwindCSS, GitHub OAuth
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshay-pratap-singh-a309b8250)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/akshayconqurers)
+[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://akshaypratapsingh7800.netlify.app)
+[![Mail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshayprince7800@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=akshayconqurers&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)
+
+</div>
+
+<br/>
 
 ---
 
-### 🤖 AI Code Complexity Reviewer  
-🔗 https://aicodecomplexityreviewer.netlify.app  
+## `> whoami`
 
-- Analyzes pasted code to estimate **Big-O complexity**
-- Visualizes control flow using **D3.js**
-- Integrated **OpenAI API** for AI-generated explanations  
-- Backend powered by **Flask (Python)**
-
-**Tech Stack:** JavaScript (ES6), D3.js, Flask, Python, OpenAI API
-
----
-
-### 🌟 Streetlight Controller Management System (SCMS)  
-🔗 https://github.com/akshayconqurers/SCMS  
-
-- IoT-based smart streetlight automation system  
-- Energy optimization using **LDR sensors & ULN2803 relay driver**  
-- Real-time fault detection & centralized monitoring  
-- 📄 **Published in IJSREM Journal**
-
-**Tech Stack:** Arduino UNO, Embedded C, IoTGecko, Sensors, Relays
+```yaml
+name     : Akshay Pratap Singh
+role     : Graduate Engineering Trainee @ HCLTech
+stack    : MERN · AWS · GCP · Azure · IoT
+degree   : B.Tech CSE, BBD NITM Lucknow (2021–2025)
+status   : Open to collaborate on cloud-native & open-source projects
+mantra   : "Build things that scale. Learn things that last."
+```
 
 ---
 
-### 🧩 Personal Portfolio  
-🔗 https://akshaypratapsingh7800.netlify.app  
+## `> ls ./skills`
 
-A dynamic portfolio showcasing projects, skills, and achievements.
+<!-- LANGUAGES -->
+**Languages & Markup**
+
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-004482?style=flat-square&logo=cplusplus&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+**Frameworks & Libraries**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+
+**Cloud & DevOps**
+
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
+![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-🔗 **All Projects:** https://github.com/akshayconqurers?tab=repositories
+## `> cat ./projects`
 
-<hr/>
+<table>
+<tr>
+<td width="50%" valign="top">
 
-## 🧠 Experience
+### 🏃 Code Marathon
+> Hackathon Team Formation Platform
 
-**💼 MERN Stack Intern — AOW UI & UX** *(Jul 2025 – Sep 2025)*  
-- Built full-stack modules using MERN  
-- Converted Figma designs into responsive React components  
-- Integrated REST APIs for production features  
+[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white)](https://code-marathon.vercel.app)
+![MERN](https://img.shields.io/badge/Stack-MERN-20232A?style=flat-square)
 
-**💼 Full-Stack Intern — Digipodium** *(Feb 2025 – Apr 2025)*  
-- Built & deployed **Code Marathon** platform  
-- Improved onboarding & UX flow for test users  
+- 50+ registrations in pilot phase
+- JWT + GitHub OAuth, RBAC
+- Deployed on Vercel + MongoDB Atlas
 
-**☁️ AWS Intern — ShapeMySkills Pvt. Ltd.** *(Jul 2024 – Aug 2024)*  
-- Deployed solutions on **EC2, S3, IAM**  
-- Improved cloud resource efficiency by **15%**
+</td>
+<td width="50%" valign="top">
 
-<hr/>
+### 🤖 AI Code Complexity Reviewer
+> Big-O Analyzer powered by OpenAI
 
-## 🚀 Skills & Technologies
+[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=netlify&logoColor=white)](https://aicodecomplexityreviewer.netlify.app)
+![AI](https://img.shields.io/badge/Stack-OpenAI%20%7C%20Flask%20%7C%20D3.js-412991?style=flat-square)
 
-**Languages:**  
-C, C++, JavaScript, TypeScript, Python, HTML, CSS  
+- Real-time Big-O complexity estimation
+- D3.js control flow visualization
+- Used by 20+ test developers
 
-**Frameworks & Libraries:**  
-React.js, Node.js, Express.js, Redux, TailwindCSS, MongoDB, SQL  
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-**Cloud & DevOps:**  
-AWS (EC2, S3, VPC, IAM, Lambda), GCP, Azure, Docker, Terraform  
+### 🌆 Streetlight Controller (SCMS)
+> IoT-based Smart City Solution
 
-**Core Concepts:**  
-DSA, REST APIs, System Design Basics, Responsive UI  
+[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/akshayconqurers/SCMS)
+![Published](https://img.shields.io/badge/Published-IJSREM-FF6F00?style=flat-square)
 
-**Tools:**  
-Git, GitHub, Linux, Vercel, VS Code  
+- LDR sensors + ULN2803 relay driver
+- Real-time fault detection
+- 📄 Published in IJSREM Journal
 
-<hr/>
+</td>
+<td width="50%" valign="top">
 
-## 🏆 Achievements
+### 🧩 Portfolio Website
+> Personal Dev Portfolio
 
-- 🏅 **Smart India Hackathon 2024 – Campus Winner Nominee**  
-  Led a 6-member team to build a medical book reviewer prototype  
+[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=netlify&logoColor=white)](https://akshaypratapsingh7800.netlify.app)
+![Portfolio](https://img.shields.io/badge/Type-Portfolio-0EA5E9?style=flat-square)
 
-- 🥇 **Digipodium Design Phase Winner (2025)**  
-  UI/UX prototype adopted in final product  
+- Showcases projects, skills & achievements
+- Clean, responsive, fast
 
-- 🎖️ **ACM BBDITM – Award of Appreciation**  
-  For technical events & workshops  
+</td>
+</tr>
+</table>
 
-- 🌐 **Core Team Member – Google Developer Student Clubs**  
-  Organized DevFest’23 & multiple tech events (500+ participants)
+🔗 **See all projects →** [github.com/akshayconqurers?tab=repositories](https://github.com/akshayconqurers?tab=repositories)
 
-<hr/>
+---
 
-## 🌱 Currently Learning
+## `> history | grep experience`
 
-- Distributed Systems & Cloud Architecture  
-- Advanced MERN patterns  
-- AI integration in real-world applications  
-- Scalable backend design
+```
+[02/2026 – Present]  Graduate Engineering Trainee .............. HCLTech
+[08/2025 – 09/2025]  MERN Stack Intern ......................... AOW UI & UX
+[02/2025 – 05/2025]  Full Stack Developer Intern ............... Digipodium
+[07/2024 – 08/2024]  AWS Cloud Trainee ......................... ShapeMySkills
+[02/2024 – 03/2025]  Vice Chair & Treasurer .................... IEEE PES & CS
+[07/2023 – 07/2024]  Event Manager ............................. GDSC (500+ participants, ↑40% attendance)
+```
 
-<hr/>
+---
 
-## 📈 GitHub Stats
+## `> cat ./achievements.log`
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=akshayconqurers&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=akshayconqurers&theme=radical" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshayconqurers&layout=compact&theme=radical" />
-</p>
+| # | Achievement | Year |
+|---|-------------|------|
+| 🏅 | **Smart India Hackathon** — Campus Winner Nominee · Led 6-member team | 2024 |
+| 🥇 | **Digipodium Design Phase** — Winner · UI/UX prototype adopted in final product | 2025 |
+| 🎖️ | **ACM BBDITM** — Award of Appreciation · Technical events & workshops | — |
+| 🌐 | **GDSC Core Team** — Organized DevFest'23, Whack Hack 2.0, Google WOW | 2023–24 |
 
-<hr/>
+---
 
-## 🤝 Let’s Collaborate
+## `> tail -f ./github-stats`
 
-Interested in:
-- Open-source projects  
-- Hackathons & developer communities  
-- Cloud-native or IoT solutions  
+<div align="center">
 
-📩 Reach out on  
-[LinkedIn](https://www.linkedin.com/in/akshay-pratap-singh-a309b8250) |  
-[GitHub](https://github.com/akshayconqurers) |  
-✉️ akshayprince7800@gmail.com  
+<img src="https://github-readme-stats.vercel.app/api?username=akshayconqurers&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&rank_icon=github" height="170"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=akshayconqurers&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=fb923c&currStreakLabel=38bdf8" height="170"/>
 
-<hr/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshayconqurers&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" height="150"/>
 
-<p align="center"><em>“Build things that scale. Learn things that last.”</em></p>
+</div>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=akshayconqurers&label=Profile%20views&style=for-the-badge" />
-</p>
+---
+
+## `> apt-get install --currently-learning`
+
+```bash
+$ learning --topics
+  ├── Distributed Systems & Cloud Architecture
+  ├── Advanced MERN patterns & microservices
+  ├── AI/ML integration in production apps
+  └── Scalable backend design & system design
+```
+
+---
+
+## `> ping collaborate`
+
+<div align="center">
+
+Interested in **open-source**, **hackathons**, **cloud-native** or **IoT** projects?  
+Let's build something meaningful.
+
+[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/akshay-pratap-singh-a309b8250)
+[![Email](https://img.shields.io/badge/Email-Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshayprince7800@gmail.com)
+
+</div>
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer&fontSize=14&fontColor=90cdf4" width="100%" />
