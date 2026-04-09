@@ -1,7 +1,7 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Pratap%20Singh&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Engineer%20%7C%20Fullstack%20Developer%20%7C%20IoT%20Builder&descAlignY=58&descSize=16&descColor=90cdf4&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Pratap%20Singh&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cloud%20Engineer%20%7C%20Fullstack%20Developer%20%7C%20&descAlignY=58&descSize=16&descColor=90cdf4&animation=fadeIn" width="100%" />
 
 </div>
 
