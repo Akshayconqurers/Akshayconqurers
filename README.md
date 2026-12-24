@@ -1,9 +1,9 @@
 <!-- HEADER -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Akshay%20Pratap%20Singh&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%26%20DevOps%20%7C%20Full%20Stack%20Developer%20%7C%20Exploring%20AI%2FML&descAlignY=58&descSize=16&descColor=90cdf4&animation=fadeIn" width="100%" alt="Akshay Pratap Singh" />
+<img src="assets/header.svg" width="100%" alt="Akshay Pratap Singh, Cloud and DevOps Engineer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=GET+%40+HCLTech+%7C+Cloud+%26+DevOps;MERN+Stack+%7C+AWS+%7C+GCP+%7C+Azure;Building+with+AI%2C+learning+how+it+works.;Building+things+that+scale.;Learning+things+that+last.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Shipping+to+the+cloud.;Automating+the+boring+parts.;GET+%40+HCLTech+%7C+Cloud+%26+DevOps;MERN+Stack+%7C+AWS+%7C+GCP+%7C+Azure;Building+with+AI%2C+learning+how+it+works.;Building+things+that+scale.;Learning+things+that+last.)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshay-pratap-singh-a309b8250)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://akshaypratapsingh7800.netlify.app)
@@ -14,19 +14,46 @@
 
 ---
 
-## `> whoami`
+## `> kubectl describe engineer akshay`
 
 ```yaml
-name     : Akshay Pratap Singh
-role     : Graduate Engineering Trainee @ HCLTech
-focus    : Cloud · DevOps · Full Stack · AI/ML (learning in public)
-stack    : MERN · AWS · GCP · Azure · IoT
-degree   : B.Tech CSE, BBD NITM Lucknow (2021–2025)
-status   : Open to collaborate on cloud-native & open-source projects
-mantra   : "Build things that scale. Learn things that last."
+apiVersion: human/v2027
+kind: Engineer
+metadata:
+  name: Akshay Pratap Singh
+  location: Lucknow, India
+  labels: { focus: cloud-devops, also: full-stack, next: mlops-ai }
+spec:
+  role: Graduate Engineering Trainee @ HCLTech
+  stack: [AWS, GCP, Azure, Kubernetes, Docker, MERN, IoT]
+  degree: B.Tech CSE, BBD NITM Lucknow (2021–2025)
+status:
+  phase: Running
+  openTo: Collaboration on cloud-native & open-source projects
+  mantra: "Build things that scale. Learn things that last."
 ```
 
-**Quick highlights:** 🚀 50+ pilot registrations on Code Marathon · 🤖 AI code reviewer used by 20+ test developers · 📄 Published in IJSREM · 🥇 Digipodium Design Phase winner
+<div align="center">
+
+| 🚀 **50+** | 🤖 **20+** | 📄 **IJSREM** | 🥇 **Winner** |
+|:---:|:---:|:---:|:---:|
+| Code Marathon pilot registrations | Test developers on AI reviewer | Published research | Digipodium Design Phase |
+
+</div>
+
+---
+
+## `> cat ./pipeline`
+
+```mermaid
+flowchart LR
+    A[Code: Git] --> B[CI/CD]
+    B --> C[Containers: Docker]
+    C --> D[Orchestrate: Kubernetes]
+    D --> E[Cloud: AWS · GCP · Azure]
+    E --> F[Monitor in production]
+    F -.feedback.-> A
+```
 
 ---
 
@@ -116,6 +143,9 @@ mantra   : "Build things that scale. Learn things that last."
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
 ![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Monitoring](https://img.shields.io/badge/Production_Monitoring-E6522C?style=flat-square)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
@@ -177,14 +207,12 @@ mantra   : "Build things that scale. Learn things that last."
 
 ## `> apt-get install --currently-learning`
 
-```bash
-$ learning --topics
-  ├── Distributed Systems & Cloud Architecture
-  ├── Advanced MERN patterns & microservices
-  ├── AI/ML integration in production apps
-  ├── GenAI & LLM mini-projects
-  └── Scalable backend design & system design
-```
+| Track | Learning now and next |
+|---|---|
+| ☁️ **Cloud & DevOps** | Distributed systems, cloud architecture, scalable backend and system design |
+| 🔁 **MLOps** | Model serving with FastAPI, containers for ML, experiment tracking with MLflow |
+| 🤖 **AI Engineering** | GenAI and LLM mini-projects, RAG, LLM evaluation, AI/ML in production apps |
+| 🌐 **Full Stack** | Advanced MERN patterns and microservices |
 
 ---
 
@@ -212,5 +240,3 @@ Let's build something meaningful.
 [![Email](https://img.shields.io/badge/Email-Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshayprince7800@gmail.com)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" width="100%" alt="" />
