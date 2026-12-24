@@ -1,221 +1,421 @@
-<!-- HEADER -->
+
+<!-- ========================================================= -->
+<!--                  AKSHAY PRATAP SINGH                      -->
+<!--               GITHUB PROFILE README                      -->
+<!-- ========================================================= -->
+
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Akshay Pratap Singh, Cloud and DevOps Engineer" />
+<!-- HERO BANNER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0f172a,50:312e81,100:0369a1&text=AKSHAY%20PRATAP%20SINGH&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Cloud%20%7C%20AI%20%7C%20Machine%20Learning%20%7C%20DevOps&descSize=17&descAlignY=58&animation=fadeIn" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=F472B6&center=true&vCenter=true&width=600&lines=Shipping+to+the+cloud+%F0%9F%9A%80;Automating+the+boring+stuff+%E2%9A%99%EF%B8%8F;Building+with+AI%2C+learning+how+it+works+%F0%9F%A4%96;GET+%40+HCLTech+%7C+Cloud+%26+DevOps)](https://git.io/typing-svg)
+<br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshay-pratap-singh-a309b8250)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://akshaypratapsingh7800.netlify.app)
-[![Mail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshayprince7800@gmail.com)
-![Profile Views](https://komarev.com/ghpvc/?username=akshayconqurers&style=for-the-badge&color=0e75b6&label=PROFILE+VIEWS)
+<a href="https://readme-typing-svg.demolab.com">
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=750&lines=Graduate+Engineering+Trainee+%40+HCLTech+%F0%9F%9A%80;Building+Cloud-Native+Systems+%E2%98%81%EF%B8%8F;Exploring+Machine+Learning+%26+MLOps+%F0%9F%A4%96;Turning+Ideas+Into+Intelligent+Solutions+%E2%9A%A1;Learning.+Building.+Deploying.+Repeating." alt="Typing SVG"/>
+</a>
+
+<br/><br/>
+
+<a href="https://linkedin.com/in/akshay-pratap-singh-a309b8250">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://akshaypratapsingh7800.netlify.app">
+<img src="https://img.shields.io/badge/Portfolio-Explore-8B5CF6?style=for-the-badge&logo=firefox&logoColor=white"/>
+</a>
+<a href="mailto:akshayprince7800@gmail.com">
+<img src="https://img.shields.io/badge/Email-Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+<a href="https://github.com/akshayconqurers">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=akshayconqurers&style=flat-square&color=38BDF8&label=PROFILE+VIEWS" />
 
 </div>
 
 ---
 
-## 🪪 Vibe check <sub>`kubectl describe engineer akshay`</sub>
+## `$ whoami`
 
 ```yaml
-apiVersion: human/v2027
-kind: Engineer
-metadata:
-  name: Akshay Pratap Singh
-  location: Lucknow, India
-  labels: { focus: cloud-devops, also: full-stack, next: mlops-ai }
-spec:
-  role: Graduate Engineering Trainee @ HCLTech
-  stack: [AWS, GCP, Azure, Kubernetes, Docker, MERN, IoT]
-  degree: B.Tech CSE, BBD NITM Lucknow (2021–2025)
-status:
-  phase: Running
-  openTo: Collaboration on cloud-native & open-source projects
-  mantra: "Build things that scale. Learn things that last."
+name: Akshay Pratap Singh
+location: Lucknow, India
+
+current_position:
+  role: Graduate Engineering Trainee
+  organization: HCLTech
+  since: February 2026
+
+education:
+  degree: B.Tech - Computer Science & Engineering
+  university: BBD NITM, Lucknow
+  graduation: 2025
+
+engineering_focus:
+  - Cloud Computing & DevOps
+  - Machine Learning
+  - AI Engineering
+  - MLOps & Automation
+  - Full Stack Development
+
+currently_exploring:
+  - AWS & Cloud Architecture
+  - Docker & Kubernetes
+  - Prometheus & Grafana
+  - Python & Machine Learning
+  - Model Deployment & MLOps
+
+mindset: "Build. Break. Learn. Ship. Repeat."
+
+status: "In production... still learning 🚀"
 ```
 
 <div align="center">
 
-| 🚀 **50+** | 🤖 **20+** | 📄 **IJSREM** | 🥇 **Winner** |
-|:---:|:---:|:---:|:---:|
-| Code Marathon pilot registrations | Test developers on AI reviewer | Published research | Digipodium Design Phase |
+### 2026 — A major milestone unlocked
+
+<img src="https://img.shields.io/badge/2026-Joined_HCLTech-0EA5E9?style=for-the-badge&logo=hcl&logoColor=white"/>
+<img src="https://img.shields.io/badge/Role-Graduate_Engineering_Trainee-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Next_Chapter-Cloud_%26_AI-16A34A?style=for-the-badge"/>
+
+**From engineering graduate to industry professional.**
+
+Learning how real-world systems are monitored, maintained, automated and scaled while building my next chapter in Machine Learning and Cloud Engineering.
 
 </div>
 
 ---
 
-## 🔁 How I ship
+## ⚡ My engineering universe
 
-```mermaid
-flowchart LR
-    A[Code: Git] --> B[CI/CD]
-    B --> C[Containers: Docker]
-    C --> D[Orchestrate: Kubernetes]
-    D --> E[Cloud: AWS · GCP · Azure]
-    E --> F[Monitor in production]
-    F -.feedback.-> A
-```
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### ☁️ Cloud & Infrastructure
+
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,linux,docker,kubernetes,terraform&theme=dark" />
+
+- Cloud computing & architecture
+- Infrastructure fundamentals
+- Containers & orchestration
+- Cloud monitoring
+- CI/CD fundamentals
+
+</td>
+<td width="50%" valign="top">
+
+### 🤖 AI & Machine Learning
+
+<img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,sklearn&theme=dark" />
+
+- Supervised & unsupervised ML
+- Model evaluation
+- Feature engineering
+- Data preprocessing
+- Experimentation & MLOps
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Observability & DevOps
+
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,docker,git,github,gitlab&theme=dark" />
+
+- Prometheus & Grafana
+- AWS CloudWatch
+- Logs, metrics & traces
+- Git-based workflows
+- CI/CD & automation
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Software Engineering
+
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,react,nodejs,express,mongodb,flask&theme=dark" />
+
+- C/C++ & JavaScript
+- Python
+- React & Node.js
+- REST APIs
+- MongoDB & Flask
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🔥 Stuff I built
+## 🧠 Currently building my next chapter
+
+<div align="center">
+
+| TRACK | CURRENT DIRECTION |
+|:---|:---|
+| ☁️ **Cloud Engineering** | AWS, GCP, Azure & distributed systems |
+| 🔁 **DevOps** | Docker, Kubernetes, Terraform & CI/CD |
+| 📈 **Observability** | Prometheus, Grafana, CloudWatch & telemetry |
+| 🤖 **Machine Learning** | Python, Scikit-learn & model evaluation |
+| 🧬 **MLOps** | MLflow, FastAPI, model serving & deployment |
+| 🧠 **AI Engineering** | LLMs, RAG & intelligent applications |
+
+</div>
+
+> My goal isn't to collect technology logos. It's to understand how systems work, solve real problems and build things that actually matter.
+
+---
+
+## 🚀 Featured projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### 🤖 AI Code Complexity Reviewer
-> Big-O Analyzer powered by OpenAI
 
-[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=netlify&logoColor=white)](https://aicodecomplexityreviewer.netlify.app)
-![AI](https://img.shields.io/badge/Stack-OpenAI%20%7C%20Flask%20%7C%20D3.js-412991?style=flat-square)
+<a href="https://aicodecomplexityreviewer.netlify.app">
+<img src="https://img.shields.io/badge/VIEW_LIVE-00C853?style=for-the-badge&logo=netlify&logoColor=white"/>
+</a>
 
-- Real-time Big-O complexity estimation
-- D3.js control flow visualization
-- Used by 20+ test developers
+<img src="https://img.shields.io/badge/OpenAI-AI-412991?style=flat-square"/>
+<img src="https://img.shields.io/badge/Flask-Python-000000?style=flat-square"/>
+<img src="https://img.shields.io/badge/D3.js-Visualization-F9A03C?style=flat-square"/>
+
+An AI-powered code complexity analysis platform.
+
+- Big-O complexity estimation
+- Control-flow visualization
+- Real-time analysis
+- 20+ test developers
 
 </td>
 <td width="50%" valign="top">
 
-### 🧠 ml-journey
-> Machine learning in public, one commit a day
+### 🧠 ML Journey
 
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/akshayconqurers/ml-journey)
-![ML](https://img.shields.io/badge/Stack-Python%20%7C%20scikit--learn%20%7C%20pandas-F7931E?style=flat-square)
+<a href="https://github.com/akshayconqurers/ml-journey">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-181717?style=for-the-badge&logo=github"/>
+</a>
 
-- Reproducible pipelines and honest evaluation
-- Cross-validation and `GridSearchCV` tuning
-- CI runs every script on each push
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
+
+My hands-on machine learning learning journey.
+
+- Reproducible ML workflows
+- Cross-validation
+- GridSearchCV optimization
+- Model evaluation
+- GitHub-based experimentation
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### 🏃 Code Marathon
-> Hackathon Team Formation Platform
 
-[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=vercel&logoColor=white)](https://code-marathon.vercel.app)
-![MERN](https://img.shields.io/badge/Stack-MERN-20232A?style=flat-square)
+<a href="https://code-marathon.vercel.app">
+<img src="https://img.shields.io/badge/VIEW_LIVE-00C853?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
 
-- 50+ registrations in pilot phase
-- JWT + GitHub OAuth, RBAC
-- Deployed on Vercel + MongoDB Atlas
+<img src="https://img.shields.io/badge/MERN-20232A?style=flat-square"/>
+<img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens"/>
+<img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/>
+
+Hackathon team formation platform.
+
+- 50+ pilot registrations
+- JWT authentication
+- GitHub OAuth
+- Role-based access control
+- Vercel & MongoDB Atlas
 
 </td>
 <td width="50%" valign="top">
 
-### 🌆 Streetlight Controller (SCMS)
-> IoT-based Smart City Solution
+### 🌆 Smart City Management System
 
-[![Repo](https://img.shields.io/badge/Repo-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/akshayconqurers/SCMS)
-![Published](https://img.shields.io/badge/Published-IJSREM-FF6F00?style=flat-square)
+<a href="https://github.com/akshayconqurers/SCMS">
+<img src="https://img.shields.io/badge/EXPLORE_REPO-181717?style=for-the-badge&logo=github"/>
+</a>
 
-- LDR sensors + ULN2803 relay driver
-- Real-time fault detection
-- 📄 Published in IJSREM Journal
+<img src="https://img.shields.io/badge/IoT-009688?style=flat-square"/>
+<img src="https://img.shields.io/badge/Research-IJSREM-orange?style=flat-square"/>
 
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
+IoT-based smart streetlight automation.
 
-### 🧩 Portfolio Website
-> Personal Dev Portfolio
-
-[![Live](https://img.shields.io/badge/Live-00C853?style=flat-square&logo=netlify&logoColor=white)](https://akshaypratapsingh7800.netlify.app)
-![Portfolio](https://img.shields.io/badge/Type-Portfolio-0EA5E9?style=flat-square)
-
-- Showcases projects, skills & achievements
-- Clean, responsive, fast
+- LDR-based sensing
+- Automated streetlight control
+- Fault detection
+- Research published in IJSREM
 
 </td>
 </tr>
 </table>
 
-🔗 **See all projects →** [github.com/akshayconqurers?tab=repositories](https://github.com/akshayconqurers?tab=repositories)
-
----
-
-## 🧰 My toolkit
-
 <div align="center">
 
-**Cloud & DevOps**
-
-<img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,docker,terraform,linux,githubactions,git,vercel&perline=10" alt="AWS, GCP, Azure, Kubernetes, Docker, Terraform, Linux, CI/CD, Git, Vercel" />
-
-**Code & Full Stack**
-
-<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,py,html,css,react,nodejs,express,redux,tailwind,flask,mongodb&perline=7" alt="C, C++, JavaScript, TypeScript, Python, HTML, CSS, React, Node.js, Express, Redux, Tailwind, Flask, MongoDB" />
-
-**AI, Data & Ops**
-
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=for-the-badge)
-![Monitoring](https://img.shields.io/badge/Production_Monitoring-E6522C?style=for-the-badge)
+<a href="https://github.com/akshayconqurers?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE_ALL_PROJECTS-38BDF8?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
 
 ---
 
-## 📍 The lore so far
+## 🏢 Professional journey
 
+```text
+2026 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━▶ PRESENT
+
+       HCLTech
+       Graduate Engineering Trainee
+       Cloud | DevOps | Support & Maintenance
+
+2025 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+       AOW Solutions
+       MERN Stack Intern
+       Aug 2025 – Sep 2025
+
+       Digipodium
+       Full Stack Developer Intern
+       Feb 2025 – May 2025
+
+2024 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+       ShapeMySkills
+       AWS Cloud Trainee
+       Jul 2024 – Aug 2024
+
+2023 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+       Google Developer Student Clubs
+       Event Manager / Core Team
+       Technical community & event management
 ```
-[02/2026 – Present]  Graduate Engineering Trainee .............. HCLTech
-[08/2025 – 09/2025]  MERN Stack Intern ......................... AOW UI & UX
-[02/2025 – 05/2025]  Full Stack Developer Intern ............... Digipodium
-[07/2024 – 08/2024]  AWS Cloud Trainee ......................... ShapeMySkills
-[02/2024 – 03/2025]  Vice Chair & Treasurer .................... IEEE PES & CS
-[07/2023 – 07/2024]  Event Manager ............................. GDSC (500+ participants, ↑40% attendance)
-```
+
+### 🌟 The 2026 chapter
+
+At HCLTech, I'm getting exposure to enterprise IT environments and cloud operations.
+
+Areas I'm exploring:
+
+- AWS CloudWatch & CloudWatch Agent
+- Grafana, Prometheus & monitoring systems
+- Metrics, logs, traces and observability
+- Docker & Kubernetes fundamentals
+- GitLab, JFrog & CI/CD workflows
+
+*Learning how enterprise infrastructure works beyond tutorials.*
 
 ---
 
-## 🏆 W’s unlocked
-
-| # | Achievement | Year |
-|---|-------------|------|
-| 🏅 | **Smart India Hackathon** — Campus Winner Nominee · Led 6-member team | 2024 |
-| 🥇 | **Digipodium Design Phase** — Winner · UI/UX prototype adopted in final product | 2025 |
-| 🎖️ | **ACM BBDITM** — Award of Appreciation · Technical events & workshops | — |
-| 🌐 | **GDSC Core Team** — Organized DevFest'23, Whack Hack 2.0, Google WOW | 2023–24 |
-
----
-
-## 🌱 Currently levelling up
-
-| Track | Learning now and next |
-|---|---|
-| ☁️ **Cloud & DevOps** | Distributed systems, cloud architecture, scalable backend and system design |
-| 🔁 **MLOps** | Model serving with FastAPI, containers for ML, experiment tracking with MLflow |
-| 🤖 **AI Engineering** | GenAI and LLM mini-projects, RAG, LLM evaluation, AI/ML in production apps |
-| 🌐 **Full Stack** | Advanced MERN patterns and microservices |
-
----
-
-## 📊 Receipts
+## 🏆 Achievements & recognition
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akshayconqurers&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9&rank_icon=github" height="170" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com/?user=akshayconqurers&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=fb923c&currStreakLabel=38bdf8" height="170" alt="GitHub streak" />
+<img src="https://img.shields.io/badge/2026-HCLTech_Graduate_Engineering_Trainee-0EA5E9?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/2025-Digipodium_Design_Winner-F59E0B?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/2024-SIH_Campus_Winner_Nominee-8B5CF6?style=for-the-badge"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshayconqurers&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" height="150" alt="Top languages" />
+</div>
+
+| YEAR | ACHIEVEMENT |
+|:---:|:---|
+| 2026 | 🚀 Joined HCLTech as Graduate Engineering Trainee |
+| 2025 | 🥇 Digipodium Design Phase Winner |
+| 2024 | 🏅 Smart India Hackathon Campus Winner Nominee |
+| 2024 | 🎖️ ACM BBDITM Award of Appreciation |
+| 2023–24 | 🌐 GDSC Core Team — DevFest'23, Whack Hack 2.0 & Google WOW |
+| — | 📄 Research publication in IJSREM |
+
+---
+
+## 📜 Certifications & learning
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Google_Cloud-Career_Practitioner-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/AWS-Cloud_Fundamentals-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Red_Hat-Enterprise_Linux-EE0000?style=for-the-badge&logo=redhat&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Microsoft-Azure_AI_Learning-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Google-Generative_AI-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 
 </div>
 
 ---
 
-## 🤝 Let’s collab
+## 📊 GitHub analytics
 
 <div align="center">
 
-Interested in **AI**, **cloud-native**, **open-source**, **hackathon** or **IoT** projects?  
-Let's build something meaningful.
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=akshayconqurers&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=818CF8&text_color=C9D1D9&rank_icon=github" />
 
-[![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0077B5?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/akshay-pratap-singh-a309b8250)
-[![Email](https://img.shields.io/badge/Email-Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akshayprince7800@gmail.com)
+<img width="49%" src="https://streak-stats.demolab.com?user=akshayconqurers&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=F97316&currStreakLabel=38BDF8" />
+
+<br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akshayconqurers&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&text_color=C9D1D9"/>
+
+</div>
+
+---
+
+## 🐍 Contribution graph
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/akshayconqurers/akshayconqurers/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake"/>
+
+</div>
+
+---
+
+## 🤝 Let's build something meaningful
+
+<div align="center">
+
+**Open to collaborating on:**
+
+☁️ Cloud-Native Projects &nbsp; • &nbsp; 🤖 AI/ML Applications
+
+🔁 DevOps & MLOps &nbsp; • &nbsp; 🌐 Open Source
+
+<br/>
+
+"If it can be automated, let's automate it.
+
+If it can be improved, let's build it better."
+
+<br/>
+
+<a href="https://linkedin.com/in/akshay-pratap-singh-a309b8250">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:akshayprince7800@gmail.com">
+<img src="https://img.shields.io/badge/DROP_AN_EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0369a1,50:312e81,100:0f172a&height=120&section=footer"/>
+
+<sub>Designed with curiosity, caffeine & countless commits. © 2026 Akshay Pratap Singh</sub>
 
 </div>
