@@ -3,7 +3,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Akshay Pratap Singh, Cloud and DevOps Engineer" />
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Shipping+to+the+cloud.;Automating+the+boring+parts.;GET+%40+HCLTech+%7C+Cloud+%26+DevOps;MERN+Stack+%7C+AWS+%7C+GCP+%7C+Azure;Building+with+AI%2C+learning+how+it+works.;Building+things+that+scale.;Learning+things+that+last.)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&pause=900&color=F472B6&center=true&vCenter=true&width=600&lines=Shipping+to+the+cloud+%F0%9F%9A%80;Automating+the+boring+stuff+%E2%9A%99%EF%B8%8F;Building+with+AI%2C+learning+how+it+works+%F0%9F%A4%96;GET+%40+HCLTech+%7C+Cloud+%26+DevOps)](https://git.io/typing-svg)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshay-pratap-singh-a309b8250)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=firefox&logoColor=white)](https://akshaypratapsingh7800.netlify.app)
@@ -14,7 +14,7 @@
 
 ---
 
-## `> kubectl describe engineer akshay`
+## 🪪 Vibe check <sub>`kubectl describe engineer akshay`</sub>
 
 ```yaml
 apiVersion: human/v2027
@@ -43,7 +43,7 @@ status:
 
 ---
 
-## `> cat ./pipeline`
+## 🔁 How I ship
 
 ```mermaid
 flowchart LR
@@ -57,7 +57,7 @@ flowchart LR
 
 ---
 
-## `> cat ./projects`
+## 🔥 Stuff I built
 
 <table>
 <tr>
@@ -136,52 +136,31 @@ flowchart LR
 
 ---
 
-## `> ls ./skills`
+## 🧰 My toolkit
+
+<div align="center">
 
 **Cloud & DevOps**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=FF9900)
-![GCP](https://img.shields.io/badge/GCP-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Monitoring](https://img.shields.io/badge/Production_Monitoring-E6522C?style=flat-square)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+<img src="https://skillicons.dev/icons?i=aws,gcp,azure,kubernetes,docker,terraform,linux,githubactions,git,vercel&perline=10" alt="AWS, GCP, Azure, Kubernetes, Docker, Terraform, Linux, CI/CD, Git, Vercel" />
 
-**AI & Data**
+**Code & Full Stack**
 
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=flat-square)
+<img src="https://skillicons.dev/icons?i=c,cpp,js,ts,py,html,css,react,nodejs,express,redux,tailwind,flask,mongodb&perline=7" alt="C, C++, JavaScript, TypeScript, Python, HTML, CSS, React, Node.js, Express, Redux, Tailwind, Flask, MongoDB" />
 
-**Languages & Markup**
+**AI, Data & Ops**
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-004482?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![matplotlib](https://img.shields.io/badge/matplotlib-11557C?style=for-the-badge)
+![Monitoring](https://img.shields.io/badge/Production_Monitoring-E6522C?style=for-the-badge)
 
-**Frameworks & Libraries**
-
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+</div>
 
 ---
 
-## `> history | grep experience`
+## 📍 The lore so far
 
 ```
 [02/2026 – Present]  Graduate Engineering Trainee .............. HCLTech
@@ -194,7 +173,7 @@ flowchart LR
 
 ---
 
-## `> cat ./achievements.log`
+## 🏆 W’s unlocked
 
 | # | Achievement | Year |
 |---|-------------|------|
@@ -205,7 +184,7 @@ flowchart LR
 
 ---
 
-## `> apt-get install --currently-learning`
+## 🌱 Currently levelling up
 
 | Track | Learning now and next |
 |---|---|
@@ -216,7 +195,7 @@ flowchart LR
 
 ---
 
-## `> tail -f ./github-stats`
+## 📊 Receipts
 
 <div align="center">
 
@@ -229,7 +208,7 @@ flowchart LR
 
 ---
 
-## `> ping collaborate`
+## 🤝 Let’s collab
 
 <div align="center">
 
